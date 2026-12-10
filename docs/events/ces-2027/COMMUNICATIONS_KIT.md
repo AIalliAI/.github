@@ -59,6 +59,10 @@ Back:
 - Read and contribute: github.com/Pick-Your-AI
 - [gap: follow-up channel for people we meet at CES]
 
+**Seven tiers.** A row of seven boxes, with the three optional tiers drawn dashed. [published: profile "Seven tiers"]
+
+**QR block.** QR code and the fallback URL as text. [gap: target]
+
 **Footer:** Preview uses synthetic demonstration data. No validated recommendations, current vendor quotes or live catalog. [published]
 
 Do not add CES or CTA logos, "exhibitor" or "partner" words, funding or legal status beyond the approved wording, vendor names or logos, benchmarks, prices, user numbers or the PCPartPicker name or logo.
